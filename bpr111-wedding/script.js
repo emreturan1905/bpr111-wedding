@@ -1,5 +1,5 @@
 // Wedding Invitation | Yuri & Tomoro
-// BPR 111 - Interactive Menu, Scroll Reveal, File Label & RSVP Validation
+// BPR 111 - Interactive Menu, Scroll Reveal, File Label & RSVP Validation (v1.1 TR)
 
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Mobile / Drawer Menu Toggle
@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (fileInput && fileNameLabel) {
     fileInput.addEventListener("change", () => {
       fileNameLabel.textContent =
-        fileInput.files.length > 0 ? fileInput.files[0].name : "選択されていません";
+        fileInput.files.length > 0 ? fileInput.files[0].name : "Dosya seçilmedi";
     });
   }
 
@@ -83,18 +83,19 @@ document.addEventListener("DOMContentLoaded", () => {
       const notes = form.notes.value.trim();
 
       if (!attendance || !inviter || !gender || !name || !furigana || !email || !notes) {
-        formError.textContent = "必須項目（出席の可否・招待元・お名前・ふりがな・メール・性別・備考）をすべてご入力ください。";
+        formError.textContent =
+          "Lütfen zorunlu alanların (katılım durumu, davet eden taraf, ad, soyad, e-posta, cinsiyet ve notlar) tamamını doldurun.";
         formError.hidden = false;
         return;
       }
 
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        formError.textContent = "正しいメールアドレスの形式で入力してください。";
+        formError.textContent = "Lütfen geçerli bir e-posta adresi girin.";
         formError.hidden = false;
         return;
       }
 
-      successSummary.textContent = `${name} 様（${inviter.value}招待）の「${attendance.value}」として受け付けました。（デモ送信）`;
+      successSummary.textContent = `${name} ${furigana} (${inviter.value} davetlisi) için yanıtınız “${attendance.value}” olarak kaydedildi. (Demo gönderim)`;
       form.hidden = true;
       replySuccess.hidden = false;
     });
@@ -103,7 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (resetFormBtn && form && replySuccess) {
     resetFormBtn.addEventListener("click", () => {
       form.reset();
-      if (fileNameLabel) fileNameLabel.textContent = "選択されていません";
+      if (fileNameLabel) fileNameLabel.textContent = "Dosya seçilmedi";
       form.hidden = false;
       replySuccess.hidden = true;
     });
