@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" width="420" height="500">
+  <rect width="420" height="500" fill="#e1e5de"/>
+  <rect x="24" y="24" width="372" height="452" fill="none" stroke="#262626" stroke-opacity="0.22" stroke-width="1"/>
+  <path d="M84,420 L84,185 A126,126 0 0,1 336,185 L336,420 Z" fill="#cfd6cb"/>
+  <circle cx="210" cy="215" r="78" fill="#4a6b52" opacity="0.9"/>
+  <path d="M132,330 L288,330 L288,420 L132,420 Z" fill="#262626"/>
+  <text x="210" y="238" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="92" fill="#f6f6f5">T</text>
+  <text x="210" y="382" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="5" fill="#f6f6f5">GROOM · TOMORO</text>
+  <text x="210" y="454" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="2" fill="#262626" opacity="0.5">PORTRAIT PLACEHOLDER</text>
+</svg>

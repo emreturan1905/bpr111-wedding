@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation | Yuri &amp; Tomoro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Noto+Sans+JP:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Right Fixed / Static Navigation -->
+  <header class="site-header" id="top">
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a href="#message" class="nav-btn">
+        <span>MESSAGE</span>
+        <span class="nav-arrow" aria-hidden="true">&#8628;</span>
+      </a>
+      <a href="#information" class="nav-btn">
+        <span>INFORMATION</span>
+        <span class="nav-arrow" aria-hidden="true">&#8628;</span>
+      </a>
+      <a href="#reply" class="nav-btn nav-btn--dark">
+        <span>YOUR REPLY</span>
+        <span class="nav-arrow" aria-hidden="true">&#8628;</span>
+      </a>
+    </nav>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="drawerMenu">
+      MENU
+    </button>
+  </header>
+
+  <!-- Fullscreen Drawer Menu (mobile + quick navigation) -->
+  <aside class="drawer-menu" id="drawerMenu" aria-hidden="true">
+    <div class="drawer-menu__top">
+      <span class="drawer-menu__brand">Yuri &amp; Tomoro</span>
+      <button type="button" class="menu-close" id="menuClose">CLOSE</button>
+    </div>
+    <ul class="drawer-menu__links">
+      <li><a href="#top" class="drawer-link">TOP</a></li>
+      <li><a href="#message" class="drawer-link">MESSAGE</a></li>
+      <li><a href="#theme" class="drawer-link">CEREMONY THEME</a></li>
+      <li><a href="#couple" class="drawer-link">BRIDE &amp; GROOM</a></li>
+      <li><a href="#information" class="drawer-link">INFORMATION</a></li>
+      <li><a href="#reply" class="drawer-link">YOUR REPLY</a></li>
+    </ul>
+    <p class="drawer-menu__meta">2026.11.29 (Sun) · @recipe mixture restaurant</p>
+  </aside>
+
+  <main>
+    <!-- 1. HERO SECTION (Asymmetric layout matching wedding.s-tmro.com) -->
+    <section class="hero" aria-label="Wedding Invitation Hero">
+      <div class="hero__grid">
+        <!-- Left & Center Area -->
+        <div class="hero__main">
+          <div class="hero__headline-wrap">
+            <h1 class="hero__title">
+              <span>Wedding</span>
+              <span>Invitation</span>
+            </h1>
+            <p class="hero__names">
+              Yuri Kunimatsu &amp; Tomoro Sugawara<br />
+              Wedding Ceremony
+            </p>
+          </div>
+
+          <!-- Curved Architectural Photo + Overlaid Event Metadata -->
+          <div class="hero__showcase">
+            <div class="hero__photo-stage">
+              <div class="hero__photo-frame">
+                <img src="images/hero-stairs.svg" alt="Yuri and Tomoro standing on concrete architectural steps" class="hero__photo" />
+                <!-- Sweeping concave mask cutting the top-left to right edge -->
+                <svg class="hero__curve-mask" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M 0,0 L 100,0 L 100,48 C 68,48 25,36 0,0 Z" fill="var(--bg)" />
+                </svg>
+              </div>
+
+              <!-- Event date & venue placed inside the curved white negative space -->
+              <div class="hero__meta">
+                <p class="hero__date">
+                  <span class="hero__date-num">2026.11.29</span>
+                  <span class="hero__date-day">(Sun)</span>
+                </p>
+                <p class="hero__tagline">&ldquo;ii-fuku-nohi&rdquo; &amp; &ldquo;ii-niku-nohi&rdquo;</p>
+                <div class="hero__venue">
+                  <a href="#information" class="hero__venue-link">@recipe</a>
+                  <span class="hero__venue-sub">mixture<br />restaurant</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Vertical Ceremony Theme Label -->
+            <div class="hero__vertical-label" aria-hidden="true">
+              <span class="v-line"></span>
+              <span class="v-text">Ceremony Theme</span>
+              <span class="v-line"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Stacked Portraits + Share The Fuku -->
+        <aside class="hero__side">
+          <div class="hero__portraits">
+            <div class="portrait-main">
+              <img src="images/couple-portrait.svg" alt="Portrait of Yuri and Tomoro" />
+            </div>
+            <div class="portrait-overlay">
+              <img src="images/holding-hands.svg" alt="Couple holding hands detail" />
+            </div>
+          </div>
+
+          <div class="hero__theme-copy">
+            <p class="share-lockup">
+              <span class="share-sans">Share</span>
+              <span class="share-sans">The</span>
+              <span class="share-fuku">
+                <em>Fuku</em>
+                <span class="fuku-tail" aria-hidden="true"></span>
+              </span>
+            </p>
+            <ul class="theme-triad">
+              <li>Good clothes</li>
+              <li>Good meats</li>
+              <li>Good Fortunes</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. MESSAGE FOR YOU -->
+    <section class="section message-section reveal" id="message">
+      <div class="container">
+        <div class="section-heading">
+          <p class="spaced-title">Message for you</p>
+        </div>
+
+        <div class="message-grid">
+          <div class="message-col message-col--en">
+            <p>We hope this message finds you well. We are delighted to share that we are getting married.</p>
+            <p>We wished to exchange our vows in the presence of those who have guided and supported us &mdash; and who we hope will continue to do so for years to come. With that wish in mind, we have chosen to hold a civil ceremony, with our guests as our witnesses.</p>
+            <p>Following the ceremony, we would be honored to have you join us for a small celebration. We know you are busy, and we are grateful for your time. It would mean a great deal to us if you could be there.</p>
+          </div>
+
+          <div class="message-col message-col--jp">
+            <p class="salutation">謹啓</p>
+            <p>お健やかにお過ごしのこととお慶び申し上げます。この度 私たちは結婚式を挙げることになりました。</p>
+            <p>これからも末永くご指導賜ります皆様の前でふたりの誓いをたてることが私たちにふさわしい形と思い、人前結婚式を行いたいと思います。どうぞ私たちの思いをご理解いただき、証人としてご列席賜りますようお願い申し上げます。</p>
+            <p>当日は挙式と併せ心ばかりの宴の席をご用意しています。ご多用中 大変恐縮ではございますが、ぜひご出席いただけますと幸いです。</p>
+            <p class="closing">謹白</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CEREMONY THEME / DRESS CODE -->
+    <section class="section theme-section reveal" id="theme">
+      <div class="container">
+        <div class="theme-box">
+          <div class="theme-box__intro">
+            <p class="theme-kicker">Dress Code</p>
+            <h2 class="theme-heading">Good clothes<br />Good meats<br />Good Fortunes</h2>
+            <p class="theme-sub">グリーン・オレンジ・ベージュいずれかのアイテムを身につけてきてくださると幸いです</p>
+            <p class="theme-desc">
+              挙式日が11月29日ということもあり「いい福・いい肉を、いい服で」みなさまと楽しめる日となればと思っております。ゲストのみなさまにはぜひ会場をテーマとした上記いずれかの色のアイテムを身につけていただければ幸いです。
+            </p>
+            <p class="theme-note">
+              ファッションアイテムが難しければハンカチなどの小物でも問題ございません。色を素敵に取り入れてくださった方にはいいことがあるかもしれません。
+            </p>
+            <p class="theme-footnote">※ 会場のイメージについてはインフォメーションをご確認ください</p>
+          </div>
+
+          <div class="swatch-grid" aria-label="Theme color swatches">
+            <div class="swatch-card">
+              <div class="swatch-circle swatch-circle--green"></div>
+              <span class="swatch-name">GREEN</span>
+              <span class="swatch-jp">グリーン</span>
+            </div>
+            <div class="swatch-card">
+              <div class="swatch-circle swatch-circle--orange"></div>
+              <span class="swatch-name">ORANGE</span>
+              <span class="swatch-jp">オレンジ</span>
+            </div>
+            <div class="swatch-card">
+              <div class="swatch-circle swatch-circle--beige"></div>
+              <span class="swatch-name">BEIGE</span>
+              <span class="swatch-jp">ベージュ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BRIDE AND GROOM -->
+    <section class="section couple-section reveal" id="couple">
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Bride and Groom</span>
+          <span>Bride and Groom</span>
+          <span>Bride and Groom</span>
+          <span>Bride and Groom</span>
+          <span>Bride and Groom</span>
+          <span>Bride and Groom</span>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="couple-grid">
+          <article class="profile-card">
+            <div class="profile-card__photo">
+              <img src="images/yuri.svg" alt="Yuri Kunimatsu" />
+            </div>
+            <div class="profile-card__body">
+              <p class="profile-role">Bride</p>
+              <h3 class="profile-name">
+                <span class="spaced-name">Yuri</span>
+                <span class="kanji-name">佑吏</span>
+              </h3>
+              <p class="profile-bio">
+                1996年生まれ。愛知県日進市出身。株式会社スペースに新卒入社以降、約7年間 名古屋市をはじめとする数々の建築・内装設計に携わる。
+              </p>
+              <ul class="tag-list">
+                <li>服</li>
+                <li>スカーフ</li>
+                <li>写真</li>
+                <li>建築</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="profile-card">
+            <div class="profile-card__photo">
+              <img src="images/tomoro.svg" alt="Tomoro Sugawara" />
+            </div>
+            <div class="profile-card__body">
+              <p class="profile-role">Groom</p>
+              <h3 class="profile-name">
+                <span class="spaced-name">Tomoro</span>
+                <span class="kanji-name">知郎</span>
+              </h3>
+              <p class="profile-bio">
+                1992年生まれ。愛知県豊川市出身。グラフィックデザイン事務所・Web制作会社 株式会社オンカを経て、11月に転職予定。
+              </p>
+              <ul class="tag-list">
+                <li>デザイン</li>
+                <li>ラジオ</li>
+                <li>写真</li>
+                <li>建築</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INFORMATION (SCHEDULE & ACCESS) -->
+    <section class="section info-section reveal" id="information">
+      <div class="container">
+        <div class="section-heading">
+          <p class="spaced-title">Information</p>
+        </div>
+
+        <div class="info-layout">
+          <div class="info-details">
+            <h2 class="info-subtitle">Schedule</h2>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Day <span>日程</span></dt>
+                <dd><strong>2026.11.29</strong> (Sun)</dd>
+              </div>
+              <div class="info-row">
+                <dt>Reception <span>受付</span></dt>
+                <dd>10:00&ndash;</dd>
+              </div>
+              <div class="info-row">
+                <dt>Opening <span>開始</span></dt>
+                <dd>10:30&ndash;</dd>
+              </div>
+            </dl>
+
+            <h2 class="info-subtitle info-subtitle--spaced">Place &amp; Access</h2>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Place</dt>
+                <dd><strong>@recipe</strong> mixture restaurant</dd>
+              </div>
+              <div class="info-row">
+                <dt>Address <span>所在地</span></dt>
+                <dd>愛知県名古屋市中村区名駅3丁目19-14 第2名古屋三交ビル1F</dd>
+              </div>
+              <div class="info-row">
+                <dt>Tel <span>電話番号</span></dt>
+                <dd><a href="tel:0527564357" class="inline-link">052-756-4357</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>Access <span>アクセス</span></dt>
+                <dd class="access-lines">
+                  <span>各線「名古屋」駅から徒歩 7分</span>
+                  <span>地下鉄桜通線「国際センター」駅から徒歩 3分</span>
+                  <span>ユニモール地下街「U10」出口から徒歩 2分</span>
+                </dd>
+              </div>
+            </dl>
+
+            <a
+              href="https://maps.google.com/?q=愛知県名古屋市中村区名駅3丁目19-14"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="outline-btn"
+            >
+              Google Maps &#8599;
+            </a>
+          </div>
+
+          <div class="info-visual">
+            <img src="images/venue.svg" alt="@recipe mixture restaurant architectural illustration" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. YOUR REPLY (RSVP FORM) -->
+    <section class="section reply-section reveal" id="reply">
+      <div class="container container--narrow">
+        <div class="section-heading">
+          <p class="spaced-title">Your Reply</p>
+          <p class="reply-intro">
+            お返事はこちらから<br />
+            恐れ入りますが <strong>10月4日（日）</strong> までに出席の可否をおしらせください
+          </p>
+        </div>
+
+        <form id="rsvpForm" class="rsvp-form" novalidate>
+          <!-- 01 Reply -->
+          <fieldset class="form-group">
+            <legend class="form-group__title">
+              <span class="group-num">01</span> Reply
+            </legend>
+
+            <div class="field-row">
+              <label class="field-label">
+                <span class="badge badge--req">必須</span> 出席の可否
+              </label>
+              <div class="pill-options">
+                <label class="pill">
+                  <input type="radio" name="attendance" value="ご出席" required />
+                  <span>ご出席</span>
+                </label>
+                <label class="pill">
+                  <input type="radio" name="attendance" value="ご欠席" />
+                  <span>ご欠席</span>
+                </label>
+                <label class="pill">
+                  <input type="radio" name="attendance" value="保留" />
+                  <span>保留</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <label class="field-label">
+                <span class="badge badge--req">必須</span> 招待元の選択
+              </label>
+              <div class="pill-options">
+                <label class="pill">
+                  <input type="radio" name="inviter" value="佑吏（新婦）" required />
+                  <span>佑吏（新婦）</span>
+                </label>
+                <label class="pill">
+                  <input type="radio" name="inviter" value="知郎（新郎）" />
+                  <span>知郎（新郎）</span>
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- 02 Memory -->
+          <fieldset class="form-group">
+            <legend class="form-group__title">
+              <span class="group-num">02</span> Memory
+            </legend>
+
+            <div class="field-row">
+              <label class="field-label" for="guestMessage">
+                <span class="badge badge--opt">任意</span> メッセージ
+              </label>
+              <textarea id="guestMessage" name="message" rows="4" placeholder="お祝いのメッセージや思い出をお聞かせください"></textarea>
+              <p class="field-hint">※ 当日のコンテンツに使用する可能性があります</p>
+            </div>
+
+            <div class="field-row">
+              <label class="field-label" for="memoryPhoto">
+                <span class="badge badge--opt">任意</span> 思い出の写真
+              </label>
+              <label class="file-picker" for="memoryPhoto">
+                <input type="file" id="memoryPhoto" name="photo" accept="image/*" />
+                <span class="file-picker__btn">ファイルを選択</span>
+                <span class="file-picker__name" id="fileNameLabel">選択されていません</span>
+              </label>
+              <p class="field-hint">※ 当日のコンテンツに使用する可能性があります</p>
+            </div>
+          </fieldset>
+
+          <!-- 03 Profile -->
+          <fieldset class="form-group">
+            <legend class="form-group__title">
+              <span class="group-num">03</span> Profile
+            </legend>
+
+            <div class="field-grid">
+              <div class="field-row">
+                <label class="field-label" for="fullName">
+                  <span class="badge badge--req">必須</span> お名前
+                </label>
+                <input type="text" id="fullName" name="name" placeholder="例：山田 太郎" required />
+              </div>
+
+              <div class="field-row">
+                <label class="field-label" for="furigana">
+                  <span class="badge badge--req">必須</span> ふりがな
+                </label>
+                <input type="text" id="furigana" name="furigana" placeholder="例：やまだ たろう" required />
+              </div>
+            </div>
+
+            <div class="field-grid">
+              <div class="field-row">
+                <label class="field-label" for="email">
+                  <span class="badge badge--req">必須</span> メールアドレス
+                </label>
+                <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+              </div>
+
+              <div class="field-row">
+                <label class="field-label">
+                  <span class="badge badge--req">必須</span> 性別
+                </label>
+                <div class="pill-options">
+                  <label class="pill">
+                    <input type="radio" name="gender" value="男性" required />
+                    <span>男性</span>
+                  </label>
+                  <label class="pill">
+                    <input type="radio" name="gender" value="女性" />
+                    <span>女性</span>
+                  </label>
+                  <label class="pill">
+                    <input type="radio" name="gender" value="無回答" />
+                    <span>無回答</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-grid field-grid--postal">
+              <div class="field-row">
+                <label class="field-label" for="postal">
+                  <span class="badge badge--opt">任意</span> 郵便番号
+                </label>
+                <input type="text" id="postal" name="postal" placeholder="450-0002" />
+              </div>
+
+              <div class="field-row">
+                <label class="field-label" for="address">
+                  <span class="badge badge--opt">任意</span> ご住所
+                </label>
+                <input type="text" id="address" name="address" placeholder="愛知県名古屋市..." />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <label class="field-label" for="phone">
+                <span class="badge badge--opt">任意</span> 電話番号
+              </label>
+              <input type="tel" id="phone" name="phone" placeholder="090-0000-0000" />
+            </div>
+
+            <div class="field-row">
+              <label class="field-label" for="notes">
+                <span class="badge badge--req">必須</span> 備考（アレルギー等）
+              </label>
+              <textarea id="notes" name="notes" rows="3" placeholder="ない場合は「特になし」とご記入ください" required></textarea>
+            </div>
+          </fieldset>
+
+          <p class="form-error" id="formError" role="alert" hidden></p>
+
+          <button type="submit" class="submit-btn">上記内容で送信する</button>
+          <p class="submit-note">※ 送信の際に数十秒ほどお時間がかかる場合がございますが画面を消さずにそのままお待ちください</p>
+        </form>
+
+        <!-- Confirmation box shown on valid submit -->
+        <div class="reply-success" id="replySuccess" hidden>
+          <h3>ご回答ありがとうございます</h3>
+          <p id="successSummary"></p>
+          <button type="button" class="outline-btn" id="resetFormBtn">フォームに戻る</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER & SPECIAL THANKS -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-title-block">
+          <p class="footer-display">Wedding<br />Invitation</p>
+          <p class="footer-names">Yuri Kunimatsu &amp; Tomoro Sugawara<br />Wedding Ceremony</p>
+        </div>
+
+        <div class="credits">
+          <p class="credits__heading">Special Thanks</p>
+          <dl class="credits__list">
+            <div><dt>Photography</dt><dd>Hiroaki Tanooka</dd></div>
+            <div><dt>Hair &amp; Makeup</dt><dd>Misato Akagi</dd></div>
+            <div><dt>Styling</dt><dd>Chisaki Kaneda</dd></div>
+            <div><dt>Location</dt><dd>Toyoda Auditorium, Nagoya University</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; All Rights Reserved. Sugawara</p>
+        <a href="#top" class="back-to-top">TOP &#8593;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

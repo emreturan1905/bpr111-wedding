@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340" width="280" height="340">
+  <rect width="280" height="340" fill="#2c2e2c"/>
+  <rect x="16" y="16" width="248" height="308" fill="none" stroke="#d8c6a8" stroke-opacity="0.45" stroke-width="1"/>
+  <!-- Abstract geometric overlapping circles representing connection & theme colors -->
+  <circle cx="116" cy="148" r="62" fill="#4a6b52" opacity="0.82"/>
+  <circle cx="166" cy="176" r="56" fill="#d96b27" opacity="0.84"/>
+  <circle cx="140" cy="162" r="34" fill="#d8c6a8" opacity="0.92"/>
+  <circle cx="140" cy="162" r="14" fill="#262626"/>
+  <line x1="48" y1="264" x2="232" y2="264" stroke="#f6f6f5" stroke-opacity="0.35"/>
+  <text x="140" y="290" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="3" fill="#f6f6f5" opacity="0.85">DETAIL PHOTO</text>
+</svg>

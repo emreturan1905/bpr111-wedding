@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+  <defs>
+    <linearGradient id="bgWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3e423f"/>
+      <stop offset="48%" stop-color="#6b706a"/>
+      <stop offset="100%" stop-color="#90948e"/>
+    </linearGradient>
+    <linearGradient id="stepLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b4b8b2"/>
+      <stop offset="50%" stop-color="#d8dbd5"/>
+      <stop offset="100%" stop-color="#c2c6c0"/>
+    </linearGradient>
+    <linearGradient id="stepSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#757973"/>
+      <stop offset="100%" stop-color="#969a94"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="620" fill="url(#bgWall)"/>
+  <!-- Foliage backdrop -->
+  <ellipse cx="470" cy="240" rx="190" ry="120" fill="#3a4a39" opacity="0.52"/>
+  <ellipse cx="660" cy="260" rx="150" ry="100" fill="#465743" opacity="0.42"/>
+  <!-- Brutalist concrete colonnade -->
+  <polygon points="0,0 130,0 130,435 0,475" fill="#343735"/>
+  <polygon points="130,0 165,0 165,420 130,435" fill="#898c86"/>
+  <polygon points="240,0 325,0 325,360 240,390" fill="#454846"/>
+  <polygon points="325,0 358,0 358,346 325,360" fill="#9ea29c"/>
+  <polygon points="448,0 508,0 508,325 448,338" fill="#595d5a"/>
+  <polygon points="508,0 532,0 532,320 508,325" fill="#b2b6b0"/>
+  <!-- Diagonal sunlit concrete stairs -->
+  <g transform="skewY(-12) translate(0, 140)">
+    <polygon points="-20,250 1060,250 1060,680 -20,680" fill="#9ba09a"/>
+    <rect x="-20" y="250" width="1080" height="22" fill="url(#stepLight)"/>
+    <rect x="-20" y="272" width="1080" height="14" fill="url(#stepSide)"/>
+    <rect x="-20" y="286" width="1080" height="22" fill="url(#stepLight)"/>
+    <rect x="-20" y="308" width="1080" height="15" fill="url(#stepSide)"/>
+    <rect x="-20" y="323" width="1080" height="23" fill="url(#stepLight)"/>
+    <rect x="-20" y="346" width="1080" height="16" fill="url(#stepSide)"/>
+    <rect x="-20" y="362" width="1080" height="24" fill="url(#stepLight)"/>
+    <rect x="-20" y="386" width="1080" height="16" fill="url(#stepSide)"/>
+    <rect x="-20" y="402" width="1080" height="24" fill="url(#stepLight)"/>
+    <rect x="-20" y="426" width="1080" height="16" fill="url(#stepSide)"/>
+    <rect x="-20" y="442" width="1080" height="25" fill="url(#stepLight)"/>
+    <rect x="-20" y="467" width="1080" height="17" fill="url(#stepSide)"/>
+    <rect x="-20" y="484" width="1080" height="25" fill="url(#stepLight)"/>
+    <rect x="-20" y="509" width="1080" height="17" fill="url(#stepSide)"/>
+    <rect x="-20" y="526" width="1080" height="26" fill="url(#stepLight)"/>
+    <rect x="-20" y="552" width="1080" height="18" fill="url(#stepSide)"/>
+    <rect x="-20" y="570" width="1080" height="28" fill="url(#stepLight)"/>
+    <rect x="-20" y="598" width="1080" height="20" fill="url(#stepSide)"/>
+  </g>
+  <!-- Sunlight slash & shadows -->
+  <polygon points="105,435 1000,190 1000,340 310,620 0,620 0,520" fill="#ffffff" opacity="0.18"/>
+  <polygon points="0,335 215,280 340,620 0,620" fill="#222523" opacity="0.22"/>
+  <!-- Minimalist editorial accent bands representing wedding palette -->
+  <rect x="498" y="390" width="46" height="8" fill="#d96b27" opacity="0.9"/>
+  <rect x="550" y="390" width="24" height="8" fill="#4a6b52" opacity="0.9"/>
+  <rect x="580" y="390" width="32" height="8" fill="#d8c6a8" opacity="0.95"/>
+  <text x="970" y="594" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#262626" opacity="0.62">HERO PHOTO · PLACEHOLDER</text>
+</svg>
